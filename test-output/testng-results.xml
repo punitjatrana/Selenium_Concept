@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="8" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-22T14:04:26 IST" name="Suite" finished-at="2026-07-22T14:04:26 IST" duration-ms="87">
+    <groups>
+      <group name="functional">
+        <method signature="Payment_Test.paymentwithupi()[pri:1, instance:Grouping.Payment_Test@776aec5c]" name="paymentwithupi" class="Grouping.Payment_Test"/>
+        <method signature="Payment_Test.paymentbywhatsapp()[pri:2, instance:Grouping.Payment_Test@776aec5c]" name="paymentbywhatsapp" class="Grouping.Payment_Test"/>
+      </group> <!-- functional -->
+      <group name="regression">
+        <method signature="Logout_Test.logoutwithemail()[pri:1, instance:Grouping.Logout_Test@1d296da]" name="logoutwithemail" class="Grouping.Logout_Test"/>
+        <method signature="Payment_Test.paymentwithupi()[pri:1, instance:Grouping.Payment_Test@776aec5c]" name="paymentwithupi" class="Grouping.Payment_Test"/>
+        <method signature="Logout_Test.logoutwithfacebook()[pri:2, instance:Grouping.Logout_Test@1d296da]" name="logoutwithfacebook" class="Grouping.Logout_Test"/>
+        <method signature="Payment_Test.paymentbywhatsapp()[pri:2, instance:Grouping.Payment_Test@776aec5c]" name="paymentbywhatsapp" class="Grouping.Payment_Test"/>
+        <method signature="Logout_Test.logoutwithinsta()[pri:3, instance:Grouping.Logout_Test@1d296da]" name="logoutwithinsta" class="Grouping.Logout_Test"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="Payment_Test.paymentwithupi()[pri:1, instance:Grouping.Payment_Test@776aec5c]" name="paymentwithupi" class="Grouping.Payment_Test"/>
+        <method signature="Payment_Test.paymentbywhatsapp()[pri:2, instance:Grouping.Payment_Test@776aec5c]" name="paymentbywhatsapp" class="Grouping.Payment_Test"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-07-22T14:04:26 IST" name="Test" finished-at="2026-07-22T14:04:26 IST" duration-ms="87">
+      <class name="Grouping.Logout_Test">
+        <test-method signature="logoutwithemail()[pri:1, instance:Grouping.Logout_Test@1d296da]" started-at="2026-07-22T14:04:26 IST" name="logoutwithemail" finished-at="2026-07-22T14:04:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutwithemail -->
+        <test-method signature="logoutwithfacebook()[pri:2, instance:Grouping.Logout_Test@1d296da]" started-at="2026-07-22T14:04:26 IST" name="logoutwithfacebook" finished-at="2026-07-22T14:04:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutwithfacebook -->
+        <test-method signature="logoutwithinsta()[pri:3, instance:Grouping.Logout_Test@1d296da]" started-at="2026-07-22T14:04:26 IST" name="logoutwithinsta" finished-at="2026-07-22T14:04:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutwithinsta -->
+      </class> <!-- Grouping.Logout_Test -->
+      <class name="Grouping.Payment_Test">
+        <test-method signature="paymentwithupi()[pri:1, instance:Grouping.Payment_Test@776aec5c]" started-at="2026-07-22T14:04:26 IST" name="paymentwithupi" finished-at="2026-07-22T14:04:26 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentwithupi -->
+        <test-method signature="paymentbywhatsapp()[pri:2, instance:Grouping.Payment_Test@776aec5c]" started-at="2026-07-22T14:04:26 IST" name="paymentbywhatsapp" finished-at="2026-07-22T14:04:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentbywhatsapp -->
+      </class> <!-- Grouping.Payment_Test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

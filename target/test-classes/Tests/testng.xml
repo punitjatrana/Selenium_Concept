@@ -1,0 +1,23 @@
+<suite name="Amazon Flow Suite" parallel="tests" thread-count="5">
+
+    <test name="chrometest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="Tests.LoginTest"/>
+            <class name="Tests.SearchTest"/>
+            <class name="Tests.LogoutTest"/>
+        </classes>
+    </test>
+
+    <test name="firefoxtest">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="Tests.LoginTest"/>
+            <class name="Tests.SearchTest"/>
+            <class name="Tests.LogoutTest"/>
+        </classes>
+    </test>
+    
+     
+
+</suite>
